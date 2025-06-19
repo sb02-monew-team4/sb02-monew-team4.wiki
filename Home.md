@@ -3,4 +3,4 @@
  [API 명세서](http://sprint-project-1196140422.ap-northeast-2.elb.amazonaws.com/sb/monew/api/swagger-ui/index.html)
 
 
-[코드잇 멘토링 OT.pdf](https://github.com/user-attachments/files/20805791/OT.pdf)
+
