@@ -9,3 +9,10 @@
 
 # 결과물 목록
 
+🎥 [시연 영상]( https://drive.google.com/file/d/1U46symiOXFsce2Uv4RJ7TaneTlSuzhLl/view?usp=drive_link )
+
+📚 [발표 자료]( https://drive.google.com/file/d/1usHrG2fbz8Lc6p01ldo8AZODnjBR1Oi_/view?usp=drive_link)
+
+🚀 
+
+✍️ 
