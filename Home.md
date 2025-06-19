@@ -13,6 +13,6 @@
 
 📚 [발표 자료]( https://drive.google.com/file/d/1usHrG2fbz8Lc6p01ldo8AZODnjBR1Oi_/view?usp=drive_link)
 
-🚀 
+🚀 [배포 링크](http://13.125.89.122/)
 
-✍️ 
+✍️ 4L 회고
