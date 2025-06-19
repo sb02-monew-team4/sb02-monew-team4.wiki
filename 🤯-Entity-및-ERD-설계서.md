@@ -1,0 +1,1 @@
+[Entity 및 ERD 설계서](https://www.notion.so/201a8e208ca980749959c271d2e6abb4)
